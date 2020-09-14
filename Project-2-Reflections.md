@@ -1,0 +1,5 @@
+## 9/14/20
+* Planning out how to setup the HA proxy and web02
+* HA on previously setup OPT network
+* web02 on the LAN with web01
+* Basic networking setups for HA proxies and web02
