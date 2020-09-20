@@ -4,3 +4,4 @@
 * web02 on the LAN with web01
 * Basic networking setups for HA proxies and web02
 ## 9/20/20
+* added priority for OPT high availability
