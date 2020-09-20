@@ -4,4 +4,7 @@
 * web02 on the LAN with web01
 * Basic networking setups for HA proxies and web02
 ## 9/20/20
+* Changed port-forwarding from web to ha
+* HA proxy configs created
+* Keepalived configured for HA1 & HA2
 * added priority on VYOS 1 & 2 for OPT high availability
