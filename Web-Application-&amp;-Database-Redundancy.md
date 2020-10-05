@@ -1,4 +1,6 @@
 # Database Setup
+This is my guide for how I setup and configured MySQL and WordPress to work with redundancy on both web and database servers. The first step was to setup my databases.
+
 u1-dylan - **IP**: 10.0.5.121, **Gateway**: 10.0.5.1, **DNS**: 10.0.5.1, .2, .3
 
 u2-dylan - **IP**: 10.0.5.122, **Gateway**: 10.0.5.1, **DNS**: 10.0.5.1, .2, .3
