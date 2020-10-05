@@ -106,3 +106,9 @@ Create keepalived file
 * _sudo systemctl status keepalived_
 ***
 [Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=10be916d-14c2-472d-b68b-ac4b00236dda)
+***
+# References
+https://blog.k.io/atech/mysql-mariadb-replication-redundancy
+https://dev.mysql.com/doc/refman/8.0/en/
+https://www.digitalocean.com/community/tutorials/how-to-optimize-wordpress-performance-with-mysql-replication-on-ubuntu-14-04
+https://wordpress.org/support/article/how-to-install-wordpress/
