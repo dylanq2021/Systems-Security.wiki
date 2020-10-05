@@ -47,6 +47,7 @@ Next create users for the local and remote servers
 * _curl -O https://wordpress.org/latest.tar.gz_
 * Extract using _tar xzvf latest.tar.gz_
 * _cp /wordpress/wp-config-sample.php /wordpress/wp-config.php_
+* _sudo setenforce 0_ (allows access to wp-admin)
 
 Open **wp-config.php** and change DB_NAME, DB_USER, DB_PASSWORD, and DB_HOST to fit your information
 
