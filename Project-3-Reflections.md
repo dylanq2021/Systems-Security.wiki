@@ -1,11 +1,11 @@
-**Problem 1:** wp-admin was not appearing on the web interface
+**Problem 1:** Web server uses HTTP instead of HTTPS
 
-**Solution 1:** I used setenforce 0 for SELinux to set it to permissive mode
+**Solution 1:** Research how to implement and enforce HTTPS certificates for my WordPress site to make it more secure
 
-**Problem 2:** MySQL was not accessible using the remote server account
+**Problem 2:** Open Firewall
 
-**Solution 2:** Going into MySQL and discovering that I made an error in assigning the remote IP with the correct user account. Reassigning the account to the correct IP and user account solved this issue
+**Solution 2:** Currently, everything on the same subnet is able to communicate with each other because they are behind a general firewall with no network zoning. Any traffic is allowed in and out on any box or server. Implementing firewall rules and zoning will reduce network traffic making communications more secure and easy to monitor
 
-**Problem 3:** Keepalived was not functioning between database 1 and database 2 and database 1 was encountering startup issues
+**Problem 3:** Everything is in plaintext
 
-**Solution 3:** After rewriting the file over in database 1 I discovered the configuration file was named incorrectly. Setting up proper MASTER and BACKUP configurations enabled redundancy and connectivity between the tow servers.
+**Solution 3:** Setting up some sort of encryption to make usernames and passwords more secure because currently, everything is available if access is gained to any of the systems
