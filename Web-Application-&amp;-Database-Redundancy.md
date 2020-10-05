@@ -103,3 +103,5 @@ Create keepalived file
 
 * _sudo systemctl start keepalived_
 * _sudo systemctl status keepalived_
+***
+[Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=10be916d-14c2-472d-b68b-ac4b00236dda)
