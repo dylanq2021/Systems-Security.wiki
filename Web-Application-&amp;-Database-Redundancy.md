@@ -109,6 +109,9 @@ Create keepalived file
 ***
 # References
 https://blog.k.io/atech/mysql-mariadb-replication-redundancy
+
 https://dev.mysql.com/doc/refman/8.0/en/
+
 https://www.digitalocean.com/community/tutorials/how-to-optimize-wordpress-performance-with-mysql-replication-on-ubuntu-14-04
+
 https://wordpress.org/support/article/how-to-install-wordpress/
