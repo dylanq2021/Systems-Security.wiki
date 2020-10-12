@@ -109,6 +109,13 @@ Create keepalived file
 ***
 [Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=10be916d-14c2-472d-b68b-ac4b00236dda)
 ***
+# Configuration Files
+[Keepalived Config File](https://github.com/dylanq2021/Systems-Security/blob/master/keepalived.conf)
+
+[MySQLd Config File](https://github.com/dylanq2021/Systems-Security/blob/master/mysqld.cnf)
+
+[WordPress Config File](https://github.com/dylanq2021/Systems-Security/blob/master/wp-config.php)
+***
 # References
 https://blog.k.io/atech/mysql-mariadb-replication-redundancy
 
