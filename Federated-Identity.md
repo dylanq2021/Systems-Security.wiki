@@ -62,6 +62,7 @@ Create a user and grant privileges to the database
 
 # Configure HTTPS for Apache
 * sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt
+* sudo nano /etc/apache2/sites-available/default-ssl.conf (Found [here](https://github.com/dylanq2021/Systems-Security/blob/master/default-ssl.conf))
 * sudo nano /etc/apache2/conf-available/ssl-params.conf (Found [here](https://github.com/dylanq2021/Systems-Security/blob/master/ssl-params.conf))
 * sudo nano /etc/apache2/sites-available/000-default.conf (Found [here](https://github.com/dylanq2021/Systems-Security/blob/master/000-default.conf))
 
