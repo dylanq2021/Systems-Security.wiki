@@ -101,6 +101,9 @@ Proceed to **Attribute/Role Mapping**
 [SSL Configuration](https://github.com/dylanq2021/Systems-Security/blob/master/default-ssl.conf)
 
 [SSL Paramters](https://github.com/dylanq2021/Systems-Security/blob/master/ssl-params.conf)
+***
+[Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e8383c94-cc19-48ad-8f21-ac5801685b45)
+***
 
 # References
 https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
