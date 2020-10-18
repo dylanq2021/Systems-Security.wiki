@@ -95,6 +95,11 @@ Proceed to **Attribute/Role Mapping**
 * Select 'username' under the **Username** attribute (Note: All the options here worked for me, username just makes it look nicer)
 * Logout and a Discord banner will now appear on the login screen
 
+# Configuration Files
+[Redirect Configuration File](https://github.com/dylanq2021/Systems-Security/blob/master/000-default.conf)
+[SSL Configuration](https://github.com/dylanq2021/Systems-Security/blob/master/default-ssl.conf)
+[SSL Paramters](https://github.com/dylanq2021/Systems-Security/blob/master/ssl-params.conf)
+
 # References
 https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
 
