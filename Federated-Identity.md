@@ -17,44 +17,19 @@
 # Creating an Amazon EC2 Instance
 * Open Amazon EC2 console at https://console.aws.amazon.com/ec2/
 * Choose **Launch Instance**
-* Select an **Amazon Machine Image** (I chose RHEL 8)
+* Select an **Amazon Machine Image** (I chose Ubuntu 18.04)
 * Continue to **Configure Instance Details** and select **Network**, **Subnet**, and **File systems** based on your environment
 * On **Configure Security Group** select the group we just created
 * Click **Review and Launch**
 
-# Install Packages and enable
-* sudo yum update -y && sudo yum install mariadb mariadb-server httpd -y && sudo yum install wget -y
-* sudo systemctl enable mariadb
-* sudo systemctl enable httpd
+# Install LAMP
+* sudo apt-get install tasksel
+* sudo tasksel
+* Untick all preselected options and then Tick LAMP Server
+* There is no default password for MySQL
 
-# Setup PHP 7.3 for Drupal
-* sudo yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
-* sudo yum -y install https://rpms.remirepo.net/enterprise/remi-release-8.rpm
-* sudo dnf -y install dnf-utils
-* sudo dnf -y module install php:remi-7.4
-* sudo yum -y install php-gd php-pdo
+You can test the LAMP stack by creating a phpinfo file inside the Apache root directory
+* cd /var/www/html
+* sudo echo "<?php echo phpinfo();?>" > info.php
 
-# Start httpd and mariadb
-* sudo systemctl start httpd
-* sudo systemctl start mariadb
-
-# MariaDB Setup
-* sudo mysql_secure_installation
-
-Create a user and answer the prompts, I selected "Yes" for them all
-
-* mysql -u root -p
-
-Setup the Drupal database
-
-* CREATE DATABASE drupal;
-
-* GRANT ALL ON drupal.* TO 'drupal'@'localhost' IDENTIFIED BY 'password';
-
-* FLUSH PRIVILEGES;
-
-* EXIT;
-
-Restart the database
-
-* sudo systemctl restart mariadb
+Go to a browser and enter http://IP_ADDRESS/info.php to confirm a successful installation
