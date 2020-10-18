@@ -47,6 +47,20 @@ Create a user and grant privileges to the database
 * FLUSH PRIVILEGES;
 * EXIT;
 
+# Install additional PHP Extensions
+* sudo apt update
+* sudo apt install php-curl php-gd php-mbstring php-xml php-xmlrpc php-soap php-intl php-zip
+* sudo systemctl restart apache2
+
+# Download WordPress
+* cd /var/www/html
+* sudo rm index.html
+* wget https://wordpress.org/latest.tar.gz
+* sudo tar xvf latest.tar.gz
+* sudo cp -R /var/www/html/wordpress/* /var/www/html/
+* sudo rm -rf wordpress
+* sudo chown -R www-data:www-data /var/www/html
+
 # References
 https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
 
