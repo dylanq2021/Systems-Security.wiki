@@ -33,3 +33,12 @@ You can test the LAMP stack by creating a phpinfo file inside the Apache root di
 * sudo echo `"<?php echo phpinfo();?>" > info.php`
 
 Go to a browser and enter http://IP_ADDRESS/info.php to confirm a successful installation
+
+# References
+https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
+
+https://blog.ssdnodes.com/blog/how-to-install-wordpress-on-ubuntu-18-04-with-lamp-tutorial/#:~:text=How%20to%20install%20WordPress%20on%20Ubuntu%2018.04%20using,5%20Step%205%3A%20Modify%20Apache%20configuration.%20More%20items
+
+https://cyberwarzone.com/how-to-install-wordpress-on-ubuntu-18-04/
+
+https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04
