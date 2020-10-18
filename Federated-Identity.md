@@ -34,6 +34,19 @@ You can test the LAMP stack by creating a phpinfo file inside the Apache root di
 
 Go to a browser and enter http://IP_ADDRESS/info.php to confirm a successful installation
 
+# Create a Wordpress Database
+First log into MySQL as a root user
+* mysql -u root -p
+
+Create the database
+* CREATE DATABASE wordpress;
+
+Create a user and grant privileges to the database
+* CREATE USER 'wpuser'@'localhost' IDENTIFIED BY 'password';
+* GRANT ALL ON wordpress.* TO 'wpuser'@'localhost' IDENTIFIED BY 'password';
+* FLUSH PRIVILEGES;
+* EXIT;
+
 # References
 https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
 
