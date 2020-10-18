@@ -21,6 +21,9 @@
 * On **Configure Security Group** select the group we just created
 * Click **Review and Launch**
 
+Connecting to the instance is a simple as opening a windows command prompt and SSH into it using the .pem key downloaded from earlier
+* ssh -i "dquirk.pem" ubuntu@ec2-54-89-207-245.compute-1.amazonaws.com
+
 # Install LAMP
 * sudo apt-get install tasksel
 * sudo tasksel
