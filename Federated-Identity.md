@@ -40,3 +40,21 @@
 
 # MariaDB Setup
 * sudo mysql_secure_installation
+
+Create a user and answer the prompts, I selected "Yes" for them all
+
+* mysql -u root -p
+
+Setup the Drupal database
+
+* CREATE DATABASE drupal;
+
+* GRANT ALL ON drupal.* TO 'drupal'@'localhost' IDENTIFIED BY 'password';
+
+* FLUSH PRIVILEGES;
+
+* EXIT;
+
+Restart the database
+
+* sudo systemctl restart mariadb
