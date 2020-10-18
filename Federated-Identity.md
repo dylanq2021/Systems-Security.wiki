@@ -13,7 +13,6 @@
 * In **Inbound Rules** section create rules for **HTTP**, **HTTPS**, and **SSH** and set the **Source** to **Anywhere** (0.0.0.0/0)
 * Choose **Create Security Group**
 
-
 # Creating an Amazon EC2 Instance
 * Open Amazon EC2 console at https://console.aws.amazon.com/ec2/
 * Choose **Launch Instance**
@@ -60,6 +59,37 @@ Create a user and grant privileges to the database
 * sudo cp -R /var/www/html/wordpress/* /var/www/html/
 * sudo rm -rf wordpress
 * sudo chown -R www-data:www-data /var/www/html
+
+# Configure HTTPS for Apache
+* sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt
+* sudo nano /etc/apache2/conf-available/ssl-params.conf
+* sudo nano /etc/apache2/sites-available/000-default.conf
+
+Enable the changes made in Apache
+* sudo a2enmod ssl
+* sudo a2enmod headers
+* sudo a2ensite default-ssl
+* sudo a2enconf ssl-params
+* sudo apache2ctl configtest
+* sudo systemctl restart apache2
+
+You should now be able to access your site using HTTPS
+
+# Setting up OAuth Authentication on WordPress using Discord
+* Under **Plugins** select 'Add New'
+* Search for 'SSO' and select the OAuth client by miniOrange and install it
+* Go to https://discord.com/developers/applications and create an application
+
+Note the Client ID and Secret as these will be needed later
+
+* In the OAuth configuration under **Configure OAuth** select 'Discord'
+* Input the Client ID and Secret from earlier
+* Copy the redirect address
+* Select **Test Configuration** and confirm it works
+
+Proceed to **Attribute/Role Mapping**
+* Select 'username' under the **Username** attribute (Note: All the options here worked for me, username just makes it look nicer)
+* Logout and a Discord banner will now appear on the login screen
 
 # References
 https://blog.ssdnodes.com/blog/install-a-lamp-stack-on-your-vps-tutorial/
