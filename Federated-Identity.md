@@ -30,6 +30,6 @@
 
 You can test the LAMP stack by creating a phpinfo file inside the Apache root directory
 * cd /var/www/html
-* sudo echo "<?php echo phpinfo();?>" > info.php
+* sudo echo `"<?php echo phpinfo();?>" > info.php`
 
 Go to a browser and enter http://IP_ADDRESS/info.php to confirm a successful installation
