@@ -2,3 +2,4 @@
 ## [[Web & Proxy Redundancy]]
 ## [[Web Application & Database Redundancy]]
 ## [[Federated Identity]]
+## [[I2P Anonymous Network]]
