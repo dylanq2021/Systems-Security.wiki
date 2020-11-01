@@ -33,4 +33,5 @@ I2P offers the capacity to torrent safely using theiur inbuilt torrent client, I
 These are the I2P chat rooms. This requires you to have a client already installed on your system. The documentation to set this up can be found at https://i2pd.readthedocs.io/en/stable/tutorials/irc/
 # References
 https://geti2p.net/en/docs
+
 https://geti2p.net/en/download/windows
