@@ -31,8 +31,10 @@ I2P offers the capacity to torrent safely using theiur inbuilt torrent client, I
 4. IRC (Internet Relay Chart)
 
 These are the I2P chat rooms. This requires you to have a client already installed on your system. The documentation to set this up can be found at https://i2pd.readthedocs.io/en/stable/tutorials/irc/
+# Reflection
+[I2P Reflection](https://github.com/dylanq2021/Systems-Security/wiki/I2P-Reflections)
 # Panopto Video
-[I2P](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f9c3f842-756d-4f57-8e71-ac660164c7c7) (Requires a Champlain login)
+[I2P Demo](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f9c3f842-756d-4f57-8e71-ac660164c7c7) (Requires a Champlain login)
 # References
 https://geti2p.net/en/docs
 
