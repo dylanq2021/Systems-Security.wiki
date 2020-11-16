@@ -3,4 +3,4 @@
 ### [[Project 3 Reflections]]
 ### [[Project 4 Reflections]]
 ### [[I2P Reflections]]
-### [[LDAP Security Reflections]]
+### [[LDAP Reflections]]
