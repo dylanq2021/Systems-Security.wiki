@@ -35,6 +35,7 @@ In JXplorer, select Security --> Trusted Servers and CAs and add the certificate
 [Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0708682d-a4ec-41cb-abf1-ac75002d2f29)
 ***
 [[LDAP Reflections]]
+***
 ## References
 https://www.miniorange.com/guide-to-setup-ldaps-on-windows-server
 
